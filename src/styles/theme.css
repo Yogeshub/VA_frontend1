@@ -1,0 +1,432 @@
+.upload-section {
+  background-color: var(--color-darkgray);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid var(--color-linkblue);
+}
+
+.upload-section h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--color-yellow);
+}
+
+.upload-controls {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.file-upload-label {
+  flex: 1;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid var(--color-linkblue);
+  background-color: #555555;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  user-select: none;
+  height: 40px;
+}
+
+.file-upload-input {
+  display: none;
+}
+
+.analyze-button {
+  background-color: var(--color-yellow);
+  color: var(--color-darkgray);
+  padding: 8px 20px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  flex-shrink: 0;
+  transition: transform 0.1s;
+  height: 40px;
+}
+
+.analyze-button:hover:not(:disabled) {
+  transform: scale(1.05);
+}
+
+/* KPI Tiles */
+.kpi-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.kpi-tile {
+  background-color: var(--color-darkgray);
+  border-top: 4px solid var(--color-linkblue);
+  border-radius: 16px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.kpi-tile h3 {
+  color: var(--color-yellow);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.kpi-tile p {
+  color: var(--color-blue);
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+/* KPI Trends Section */
+.kpi-trends-section {
+  background-color: var(--color-darkgray);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  border: 1px solid var(--color-linkblue);
+}
+
+.kpi-trends-section h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--color-yellow);
+}
+
+.metric-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.metric-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--color-linkblue);
+  background-color: var(--color-darkgray);
+  color: var(--color-yellow);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.metric-btn.selected {
+  border: 2px solid var(--color-yellow);
+  background-color: var(--color-yellow);
+  color: var(--color-darkgray);
+}
+
+/* No KPI message */
+.no-kpi-message {
+  text-align: center;
+  color: var(--color-yellow);
+  margin-bottom: 24px;
+}
+
+/* Variance Section */
+.variance-section {
+  background-color: var(--color-darkgray);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  overflow-x: auto;
+  border: 1px solid var(--color-linkblue);
+}
+
+.variance-section h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: var(--color-yellow);
+}
+
+.variance-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  color: var(--color-white);
+}
+
+.variance-table thead {
+  background-color: #333333;
+  color: #c0c0c0;
+}
+
+.variance-table th,
+.variance-table td {
+  border: 1px solid #444;
+  padding: 8px;
+  text-align: left;
+}
+
+.row-even {
+  background-color: #646464;
+}
+
+.row-odd {
+  background-color: #808080;
+}
+
+/* AI Insights Section */
+.ai-insights-section {
+  background-color: var(--color-darkgray);
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  position: relative;
+  border: 1px solid var(--color-linkblue);
+}
+
+.ai-insights-section h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color:yellow ;
+}
+
+.generate-ai-btn {
+  background-color: var(--color-black);
+   border: 1px solid var(--color-linkblue);
+  color: var(--color-yellow);
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.generate-ai-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.ai-insight-text {
+  background-color: #444444;
+  border-left: 4px solid var(--color-linkblue);
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.3);
+  max-width: 100%;
+  margin-top: 16px;
+  color: #f0f0f0;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.icon-btn {
+  border-radius: 50%;
+  padding: 8px;
+  cursor: pointer;
+  color: var(--color-yellow);
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease;
+}
+
+.email-btn {
+  background-color: var(--color-linkblue);
+}
+
+.email-btn:hover {
+  background-color: #28527a;
+}
+
+.pdf-btn {
+  background-color: var(--color-green);
+}
+
+.pdf-btn:hover {
+  background-color: #247b30;
+}
+
+.word-btn {
+  background-color: var(--color-yellow);
+  color: var(--color-darkgray);
+}
+
+.word-btn:hover {
+  filter: brightness(90%);
+}
+
+
+/* theme.css */
+
+:root {
+  --color-bg-dark: #333333;
+  --color-yellow: #ffe600;
+  --color-black: #333333;
+  --color-white: #ffffff;
+  --shadow-light: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* Chat window */
+.chat-window {
+  background-color: var(--color-bg-dark);
+  border: 2px solid var(--color-yellow);
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  position: relative;
+}
+
+/* Close button inside chat */
+.chat-close-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  color: var(--color-yellow);
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+/* Floating chat bubble button */
+.chat-bubble-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 50;
+  background-color: var(--color-yellow);
+  color: var(--color-black);
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  box-shadow: var(--shadow-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  cursor: pointer;
+  border: 2px solid var(--color-black);
+  transition: transform 0.1s;
+}
+
+.chat-bubble-btn:hover {
+  transform: scale(1.1);
+}
+
+
+/* Navbar theme */
+.navbar {
+  background-color: #333333; /* Dark Gray */
+  color: #ffe600;            /* Yellow */
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  font-family: 'Arial', sans-serif;
+  position: relative;
+}
+
+/* Application title in center */
+.navbar .app-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffe600;
+  flex: 1;
+  text-align: center;
+  user-select: none;
+}
+
+/* Hamburger menu button */
+.navbar .hamburger-btn {
+  background: none;
+  border: none;
+  color: #ffe600;
+  font-size: 28px;
+  cursor: pointer;
+  display: none; /* hidden on desktop */
+}
+
+/* Container for right-side icons */
+.navbar .right-icons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+/* Right-side icon styles */
+.navbar .right-icons a,
+.navbar .user-icon {
+  color: #ffe600;
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar .right-icons a:hover,
+.navbar .user-icon:hover {
+  color: #ffffff;
+}
+
+/* Sidebar menu for mobile */
+.navbar .sidebar {
+  position: absolute;
+  top: 56px;
+  right: 0;
+  background-color: #2e2e38;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+/* Sidebar links */
+.navbar .sidebar a {
+  color: #ffe600;
+  margin: 12px 0;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.navbar .sidebar a:hover {
+  color: #ffffff;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar .right-icons .menu-icon {
+    display: none; /* hide dashboard/help icons */
+  }
+  .navbar .hamburger-btn {
+    display: block; /* show hamburger on mobile */
+  }
+}
+
+/* Logo styling */
+.navbar-logo {
+  height: 36px;
+  cursor: pointer;
+  object-fit: contain;
+}
+
+/* Slight hover effect like Slack/Teams */
+.navbar-logo:hover {
+  opacity: 0.85;
+}
+
+/* Mobile behavior */
+@media (max-width: 768px) {
+  .navbar-logo {
+    height: 32px;
+  }
+}

@@ -1,0 +1,86 @@
+:root {
+  --color-yellow: #ffe600;
+  --color-darkgray: #333333;
+  --color-linkblue: #336699;
+  --color-red: #f04c3e;
+  --color-blue: #00a3ae;
+  --color-purple: #91278f;
+  --color-green: #2c973e;
+  --color-lilac: #ac98db;
+  --font-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-primary);
+  background-color: var(--color-darkgray);
+  color: var(--color-yellow);
+}
+
+.dashboard-container {
+  padding: 24px;
+  min-height: 100vh;
+  background-color: var(--color-darkgray);
+  color: var(--color-yellow);
+}
+
+.dashboard-title {
+  font-size: 2.25rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 24px;
+  color: var(--color-yellow);
+}
+
+/* Common buttons */
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.file-upload-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.file-upload-label {
+  padding: 8px 16px;
+  border-radius: 12px;
+  background-color: #555555;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  min-width: 140px;
+}
+
+.file-upload-input {
+  display: none;
+}
+
+.file-name {
+  color: #ffe600;
+  font-size: 0.9rem;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.analyze-button {
+  padding: 8px 20px;
+  border-radius: 12px;
+  background-color: #ffe600;
+  color: #333333;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: transform 0.1s;
+}
+
+.analyze-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
